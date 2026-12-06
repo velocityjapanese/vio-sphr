@@ -627,5 +627,42 @@
       }
     ],
     "timestamp": "2026-12-05T17:14:35.858775+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261206_165544.mp4",
+    "youtube_id": "d4s_La__FL8",
+    "youtube_url": "https://youtu.be/d4s_La__FL8",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Meditation beyond the Endless Blue · Original Cinematic Violin",
+    "piece_title": "Meditation beyond the Endless Blue",
+    "seed": 385775881,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Dusk"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-06T17:13:58.411549+00:00"
   }
 ]
