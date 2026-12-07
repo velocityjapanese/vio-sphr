@@ -664,5 +664,42 @@
       }
     ],
     "timestamp": "2026-12-06T17:13:58.411549+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261207_213626.mp4",
+    "youtube_id": "dGMOMQdPXTw",
+    "youtube_url": "https://youtu.be/dGMOMQdPXTw",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Calm Violin & Piano | Aubade in the Starless Sea · Original Cinematic (HD)",
+    "piece_title": "Aubade in the Starless Sea",
+    "seed": 131226108,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Horizon"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Cascade"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Snowfall"
+      }
+    ],
+    "timestamp": "2026-12-07T21:55:07.705766+00:00"
   }
 ]
