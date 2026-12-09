@@ -738,5 +738,42 @@
       }
     ],
     "timestamp": "2026-12-08T20:24:53.358122+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261209_231627.mp4",
+    "youtube_id": "SzB5lbu1hTE",
+    "youtube_url": "https://youtu.be/SzB5lbu1hTE",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Solace of the Endless Blue · Original Cinematic",
+    "piece_title": "Solace of the Endless Blue",
+    "seed": 497103100,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:40",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:57",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:55",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:53",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-09T23:30:44.346249+00:00"
   }
 ]
