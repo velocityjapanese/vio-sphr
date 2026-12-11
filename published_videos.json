@@ -775,5 +775,42 @@
       }
     ],
     "timestamp": "2026-12-09T23:30:44.346249+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261211_012100.mp4",
+    "youtube_id": "oT1SpCAACa0",
+    "youtube_url": "https://youtu.be/oT1SpCAACa0",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Solace beyond the Snowfall · Original Cinematic Suite",
+    "piece_title": "Solace beyond the Snowfall",
+    "seed": 415059821,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Drift"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-11T01:39:07.390370+00:00"
   }
 ]
