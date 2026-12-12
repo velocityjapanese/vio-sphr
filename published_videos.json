@@ -812,5 +812,42 @@
       }
     ],
     "timestamp": "2026-12-11T01:39:07.390370+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261212_012048.mp4",
+    "youtube_id": "FA3loBP_R9o",
+    "youtube_url": "https://youtu.be/FA3loBP_R9o",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Romanza beneath the First Light · Original Cinematic (HD)",
+    "piece_title": "Romanza beneath the First Light",
+    "seed": 589353533,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Awakening"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-12T01:35:36.987860+00:00"
   }
 ]
