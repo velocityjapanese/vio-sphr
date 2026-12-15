@@ -923,5 +923,42 @@
       }
     ],
     "timestamp": "2026-12-13T23:52:31.518584+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261215_044626.mp4",
+    "youtube_id": "CryBNseCFFo",
+    "youtube_url": "https://youtu.be/CryBNseCFFo",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Aubade in the Winter Lake · Original Cinematic (1080p HD)",
+    "piece_title": "Aubade in the Winter Lake",
+    "seed": 1203410633,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Dusk"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-15T04:57:37.750304+00:00"
   }
 ]
