@@ -997,5 +997,42 @@
       }
     ],
     "timestamp": "2026-12-16T03:50:11.677417+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261216_184710.mp4",
+    "youtube_id": "lci16hiccE8",
+    "youtube_url": "https://youtu.be/lci16hiccE8",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Meditation for the Amber Rain · Original Cinematic Violin",
+    "piece_title": "Meditation for the Amber Rain",
+    "seed": 723388512,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Horizon"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Tide"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-16T19:05:00.061595+00:00"
   }
 ]
