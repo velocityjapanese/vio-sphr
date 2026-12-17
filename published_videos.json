@@ -1034,5 +1034,42 @@
       }
     ],
     "timestamp": "2026-12-16T19:05:00.061595+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261217_145840.mp4",
+    "youtube_id": "jadONsifSRc",
+    "youtube_url": "https://youtu.be/jadONsifSRc",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Meditation for the Distant Bells · Original Cinematic Violin",
+    "piece_title": "Meditation for the Distant Bells",
+    "seed": 968366047,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Dusk"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-17T15:16:37.814384+00:00"
   }
 ]
