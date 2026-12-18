@@ -1071,5 +1071,42 @@
       }
     ],
     "timestamp": "2026-12-17T15:16:37.814384+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261218_145005.mp4",
+    "youtube_id": "ZCH_La1mGhs",
+    "youtube_url": "https://youtu.be/ZCH_La1mGhs",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Valse beneath the Tidal Glass · Original Cinematic Suite",
+    "piece_title": "Valse beneath the Tidal Glass",
+    "seed": 6429867,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Ascent"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Embers"
+      }
+    ],
+    "timestamp": "2026-12-18T15:03:58.983325+00:00"
   }
 ]
