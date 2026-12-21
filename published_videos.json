@@ -1182,5 +1182,42 @@
       }
     ],
     "timestamp": "2026-12-20T14:23:57.485704+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261221_174430.mp4",
+    "youtube_id": "jGTLdQQDWdM",
+    "youtube_url": "https://youtu.be/jGTLdQQDWdM",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Ballad beyond the Glass Horizon · Original Cinematic (1080p HD)",
+    "piece_title": "Ballad beyond the Glass Horizon",
+    "seed": 332028882,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Reverie"
+      },
+      {
+        "time": "02:46",
+        "title": "II. Return"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "13:03",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-21T18:00:24.693333+00:00"
   }
 ]
