@@ -1219,5 +1219,42 @@
       }
     ],
     "timestamp": "2026-12-21T18:00:24.693333+00:00"
+  },
+  {
+    "video_file": "ViolinSpheric_15min_20261222_154202.mp4",
+    "youtube_id": "D7JpMyscHg8",
+    "youtube_url": "https://youtu.be/D7JpMyscHg8",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Violin & Piano | Elegy of the Winter Lake · Original Cinematic (1080p HD)",
+    "piece_title": "Elegy of the Winter Lake",
+    "seed": 909222244,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Stillness"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Return"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Snowfall"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Reverie"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-22T15:56:54.418840+00:00"
   }
 ]
